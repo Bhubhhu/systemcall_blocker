@@ -1,0 +1,18 @@
+{
+    "global_blocks": [],
+    "sys_open": {
+        "blocked_paths": [
+            "/etc/shadow",
+            "/etc/passwd",
+            "/root/"
+        ],
+        "admin_uid": 0
+    },
+    "sys_execve": {
+        "blocked_targets": [
+            "/bin/bash",
+            "/bin/sh",
+            "python3"
+        ]
+    }
+}
